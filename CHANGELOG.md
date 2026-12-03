@@ -4,7 +4,29 @@ Everything the mod has gained, newest first. Each minor version is one big addit
 versions are the steps it came in, with the pull requests behind them. Names are today's: the
 boss was first called the Watcher, and its lens, trim and gaze were named after it.
 
-The design behind all of it is in [docs/pale-garden.md](docs/pale-garden.md).
+The designs are in [Pale Garden](docs/pale-garden.md) and [Ancient Nature](docs/ancient-nature.md).
+
+## 0.6: Ancient Grove foundation
+
+### 0.6.0
+
+- **Restore an Ancient Grove** by cultivating the sniffer's torchflowers and pitcher plants.
+  Connected plantings gain stages 0–4 from plant quantity, variety, coverage and shape. At
+  stage 1 the ground becomes the registered `vanillareforged:ancient_grove` biome, with its own
+  grass, foliage, water and sky colors. Existing terrain and vegetation stay in place.
+- **Forgiving progression** uses the softer shape penalty and a 10% downgrade margin.
+  The original biomes return if the grove drops to stage 0. Separate stacked habitats keep
+  independent stages; slopes can connect naturally.
+- **Persistent, incremental tracking** discovers existing plants in loaded chunks, responds to
+  growth and terrain changes, and retains unloaded habitat summaries without loading chunks.
+  Original biome identities and current stages survive saves.
+- **Server tuning** is available in `config/worlds-rekindled/grove.json`. Operators can use
+  `/grove` to inspect the local stage, score and footprint. All new text is translated into
+  the six supported languages.
+
+This release establishes the core. New plants, mobs, sniffer discoveries and farming rewards
+are planned for later minor versions. See the [core guide](docs/ancient-grove-core.md) for
+default thresholds and playtesting instructions.
 
 ## 0.5: The complete Pale Garden beta
 

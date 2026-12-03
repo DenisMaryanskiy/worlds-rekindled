@@ -1,7 +1,8 @@
 # Ancient nature: planning guide
 
-Status: **core progression design selected; numerical tuning and later-stage content pending**.
-Recorded: 2026-12-02. No implementation has started for this expansion.
+Status: **0.6.0 core implemented; in-game tuning and later-stage content pending**.
+Recorded: 2026-12-02. Core implementation: 2026-12-04; see the
+[implementation and playtesting guide](ancient-grove-core.md) for current behavior.
 Latest algorithm decisions: 2026-12-04; see the follow-up at the end of this guide.
 
 Standalone models have now been run: see the latest
@@ -485,7 +486,8 @@ settled ahead of each later release.
     discovery cues, advancements and whether XP adds anything necessary.
 
 The user selected a core-first sequence, beginning with 0.6.0. Remaining content questions can be
-settled later. This guide records planning decisions; implementation has not started.
+settled later. This guide records planning decisions and their analysis history; current 0.6.0
+implementation details are in the [core guide](ancient-grove-core.md).
 
 ## 12. Algorithm review: 2026-12-03
 
@@ -824,3 +826,20 @@ and 10% margin are now selected; numerical tuning does not demonstrate Minecraft
 Tree recognition, terrain mutations,
 chunk lifecycle, saved-state recovery, biome overlap/reversal and client synchronization remain
 integration work. The model's surface and coverage rules remain explicit test assumptions.
+
+## 15. 0.6.0 implementation
+
+The [core guide](ancient-grove-core.md) specifies the implemented surface recognition, terrain
+invalidation, per-tick budgets, configuration, save format and native biome-palette ownership.
+It supersedes earlier open implementation questions for the torchflower/pitcher core.
+
+The Java implementation uses moving `3 × 3` windows, a local height limit of 3, grove-wide
+square-root species counts, the softer shape factor and the selected 10% retention margin.
+Samples are cached by ground block position and roots indexed by chunk and column; there is no
+gameplay tile boundary or mandatory `3 × 3` storage tile. Matching Python/Java scores and shifted
+layouts are checked by GameTests. This preserves the agreed separation between caching and
+habitat measurement without adding another tile index for the initial two plant species.
+
+New stage content remains outside this release. Existing crops and adult plants count as one
+root of their species at every age; separate maturity, fruit and tree-canopy rules belong to the
+releases that introduce those plants.
