@@ -3,9 +3,13 @@
 A vanilla+ Fabric mod that gives recent Minecraft updates (starting with the Pale Garden)
 meaningful rewards: new items, ingredients and mechanics that fit the base game.
 
-**0.5.1 — Pale Garden beta** contains the first feature-complete biome improvement: discover the Pale
-Ruin, learn its guards' gaze and heart mechanics, wake the Elderwood, and bring home masks,
-Sentries, building materials and trophies. Cleaner summoning copper selects a stronger boss.
+**0.6.0 — Ancient Grove core** begins the peaceful ancient-nature expansion. Cultivate the sniffer's
+torchflowers and pitcher plants to restore a real Ancient Grove biome. Connected plantings share
+progress; separated layers grow independently. This release adds the progression foundation;
+new discoveries, creatures and farming rewards follow in later versions.
+
+The complete Pale Garden beta is also included: discover the Pale Ruin, wake the Elderwood,
+and bring home masks, Sentries, building materials and trophies.
 
 - Minecraft: 26.3 (Java Edition)
 - Loader: Fabric Loader 0.19.5 + Fabric API
@@ -14,6 +18,8 @@ Sentries, building materials and trophies. Cleaner summoning copper selects a st
 - Languages: English, Russian, German, French, Spanish, Italian
 
 What each version added is in [CHANGELOG.md](CHANGELOG.md).
+Grove rules, server configuration and playtesting instructions are in the
+[Ancient Grove core guide](docs/ancient-grove-core.md).
 
 The internal mod ID and content namespace remain `vanillareforged` for compatibility with
 existing worlds. The downloadable JAR is named `worlds-rekindled-<version>.jar`.
@@ -65,14 +71,14 @@ The [CurseForge listing kit](docs/publishing/curseforge/README.md) contains the 
 description, project fields and avatar. Regenerate the pixel-art avatar and embedded mod icon
 with `python3 tools/mod_icon.py`.
 
-Pushing a version tag that matches `version` in `gradle.properties` (e.g. `v0.5.1`) builds the mod,
+Pushing a version tag that matches `version` in `gradle.properties` (e.g. `v0.6.0`) builds the mod,
 runs its GameTests and publishes the jar as a GitHub Release, with that version's section of the
 changelog as its notes. Versions before 1.0 are published as beta prereleases. Tag the merged
 release commit on `main`:
 
 ```bash
-git tag -a v0.5.1 -m "Worlds Rekindled 0.5.1 - Pale Garden beta"
-git push origin v0.5.1
+git tag -a v0.6.0 -m "Worlds Rekindled 0.6.0 - Ancient Grove core"
+git push origin v0.6.0
 ```
 
 ## License

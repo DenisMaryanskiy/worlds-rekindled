@@ -6,6 +6,7 @@
 		"CarvedPumpkinBlockMixin",
 		"CreakingHeartBlockMixin",
 		"CreakingMixin",
+		"GroveChunkMixin",
 		"LivingEntityMixin"
 	],
 	"injectors": {

@@ -85,5 +85,8 @@
   "subtitles.vanillareforged.entity.elderwood.splinter": "Летят щепки",
   "subtitles.vanillareforged.entity.elderwood.stun": "Древний дуб оглушён",
   "subtitles.vanillareforged.entity.elderwood.throw": "Древний дуб бросает смолу",
-  "trim_pattern.vanillareforged.elderwood": "Отделка «Древний дуб»"
+  "trim_pattern.vanillareforged.elderwood": "Отделка «Древний дуб»",
+  "biome.vanillareforged.ancient_grove": "Древняя роща",
+  "commands.vanillareforged.grove.status": "Древняя роща — стадия %s/4, очки %s, восстановленная площадь %s",
+  "commands.vanillareforged.grove.overworld": "Древние рощи можно восстановить в обычном мире."
 }

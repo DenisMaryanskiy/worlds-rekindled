@@ -1,6 +1,7 @@
 package com.dmaryanskiy.vanillareforged;
 
 import com.dmaryanskiy.vanillareforged.petrification.Petrification;
+import com.dmaryanskiy.vanillareforged.grove.AncientGroves;
 import com.dmaryanskiy.vanillareforged.ruin.ModStructureTypes;
 
 import net.fabricmc.api.ModInitializer;
@@ -32,6 +33,7 @@ public class VanillaReforged implements ModInitializer {
 		ModStructureTypes.initialize();
 		ElderwoodGaze.initialize();
 		Petrification.initialize();
+		AncientGroves.initialize();
 
 		LOGGER.info("Worlds Rekindled loaded");
 	}

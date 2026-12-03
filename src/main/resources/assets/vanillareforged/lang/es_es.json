@@ -85,5 +85,8 @@
   "subtitles.vanillareforged.entity.elderwood.splinter": "Madera se astilla",
   "subtitles.vanillareforged.entity.elderwood.stun": "Roble ancestral aturdido",
   "subtitles.vanillareforged.entity.elderwood.throw": "Roble ancestral lanza resina",
-  "trim_pattern.vanillareforged.elderwood": "Diseño de armadura de roble ancestral"
+  "trim_pattern.vanillareforged.elderwood": "Diseño de armadura de roble ancestral",
+  "biome.vanillareforged.ancient_grove": "Arboleda ancestral",
+  "commands.vanillareforged.grove.status": "Arboleda ancestral — etapa %s/4, puntuación %s, terreno restaurado %s",
+  "commands.vanillareforged.grove.overworld": "Las arboledas ancestrales se pueden restaurar en la Superficie."
 }

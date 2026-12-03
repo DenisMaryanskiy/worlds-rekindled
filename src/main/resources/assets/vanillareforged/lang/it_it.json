@@ -85,5 +85,8 @@
   "subtitles.vanillareforged.entity.elderwood.splinter": "Legno si scheggia",
   "subtitles.vanillareforged.entity.elderwood.stun": "Quercia ancestrale stordita",
   "subtitles.vanillareforged.entity.elderwood.throw": "Quercia ancestrale lancia resina",
-  "trim_pattern.vanillareforged.elderwood": "Ornamento stile quercia ancestrale"
+  "trim_pattern.vanillareforged.elderwood": "Ornamento stile quercia ancestrale",
+  "biome.vanillareforged.ancient_grove": "Boschetto ancestrale",
+  "commands.vanillareforged.grove.status": "Boschetto ancestrale — fase %s/4, punteggio %s, terreno ripristinato %s",
+  "commands.vanillareforged.grove.overworld": "I boschetti ancestrali possono essere ripristinati nel Sopramondo."
 }

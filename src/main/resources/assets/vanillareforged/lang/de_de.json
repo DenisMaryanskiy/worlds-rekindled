@@ -85,5 +85,8 @@
   "subtitles.vanillareforged.entity.elderwood.splinter": "Holz splittert",
   "subtitles.vanillareforged.entity.elderwood.stun": "Urbaum ist betäubt",
   "subtitles.vanillareforged.entity.elderwood.throw": "Urbaum wirft Harz",
-  "trim_pattern.vanillareforged.elderwood": "Urbaum-Rüstungsbesatz"
+  "trim_pattern.vanillareforged.elderwood": "Urbaum-Rüstungsbesatz",
+  "biome.vanillareforged.ancient_grove": "Uralter Hain",
+  "commands.vanillareforged.grove.status": "Uralter Hain — Stufe %s/4, Punkte %s, wiederhergestellte Fläche %s",
+  "commands.vanillareforged.grove.overworld": "Uralte Haine können in der Oberwelt wiederhergestellt werden."
 }

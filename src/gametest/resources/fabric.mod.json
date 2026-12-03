@@ -25,7 +25,8 @@
 			"com.dmaryanskiy.vanillareforged.test.PaleRuinTest",
 			"com.dmaryanskiy.vanillareforged.test.PaleRuinLootTest",
 			"com.dmaryanskiy.vanillareforged.test.ResinGlassTest",
-			"com.dmaryanskiy.vanillareforged.test.TranslationTest"
+			"com.dmaryanskiy.vanillareforged.test.TranslationTest",
+			"com.dmaryanskiy.vanillareforged.test.AncientGroveTest"
 		]
 	},
 	"depends": {

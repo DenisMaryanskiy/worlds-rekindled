@@ -85,5 +85,8 @@
   "subtitles.vanillareforged.entity.elderwood.splinter": "Wood splinters",
   "subtitles.vanillareforged.entity.elderwood.stun": "Elderwood is stunned",
   "subtitles.vanillareforged.entity.elderwood.throw": "Elderwood throws resin",
-  "trim_pattern.vanillareforged.elderwood": "Elderwood Armor Trim"
+  "trim_pattern.vanillareforged.elderwood": "Elderwood Armor Trim",
+  "biome.vanillareforged.ancient_grove": "Ancient Grove",
+  "commands.vanillareforged.grove.status": "Ancient Grove — stage %s/4, score %s, restored ground %s",
+  "commands.vanillareforged.grove.overworld": "Ancient groves can be restored in the Overworld."
 }

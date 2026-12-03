@@ -85,5 +85,8 @@
   "subtitles.vanillareforged.entity.elderwood.splinter": "Éclats de bois",
   "subtitles.vanillareforged.entity.elderwood.stun": "Le chêne ancestral est étourdi",
   "subtitles.vanillareforged.entity.elderwood.throw": "Le chêne ancestral lance de la résine",
-  "trim_pattern.vanillareforged.elderwood": "Ornement du chêne ancestral"
+  "trim_pattern.vanillareforged.elderwood": "Ornement du chêne ancestral",
+  "biome.vanillareforged.ancient_grove": "Bosquet ancestral",
+  "commands.vanillareforged.grove.status": "Bosquet ancestral — stade %s/4, score %s, surface restaurée %s",
+  "commands.vanillareforged.grove.overworld": "Les bosquets ancestraux peuvent être restaurés dans le monde normal."
 }
