@@ -21,6 +21,10 @@ jobs:
           distribution: 'microsoft'
       - name: make gradle wrapper executable
         run: chmod +x ./gradlew
+      - name: check grove progression model
+        run: |
+          python3 tools/grove_surface_simulation.py --report docs/ancient-nature-surface-simulation.md
+          git diff --exit-code -- docs/ancient-nature-surface-simulation.md
       - name: build
         run: ./gradlew build
       # The GameTest server's own log and any crash report say more than the build output does.
